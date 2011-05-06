@@ -1,0 +1,32 @@
+libonion is a lightweight library to help you to create webservers in C programming language. These webservers may be a web application, expanding you own application to have some web functionality, or a fully featured webserver if you want.
+
+Normally a new handler is created that can serve the data, reading it from a file, processing some data... but there are many default handlers included with the most standard needs. 
+
+The name **onion** comes from that idea that the path transversal is done using many layers: on one layer you set the auth control, on another you check the server hostname (so you can have virtual hosts) on another a regular expression sends you to one or another path... Check on [[examples]] for how to do it.
+
+## Features
+
+* Lightweight **C library** to add a webserver to an existing program
+* Provides everything necessary to add [[full webserver functionality]].
+* [[ARM]] support
+* [[SSL]] support via gnutls ([[http://www.gnu.org/software/gnutls/]]).
+* [[Session]] support
+* [[Pthread]] support
+* [[PAM]] support
+* [[Templating]] system based on Django's
+* Of course normal [[HTTP methods]]: GET, POST, file upload support
+* Console, syslog or custom [[logging]].
+
+
+
+## Current usage
+
+libonion is in active use on ARM projects and comes with several quite usefull example programs.
+
+## License
+
+libonion is licensed under AGPLv3. This allows to use it on any AGPL project. If you need libonion for a project that does not fit this license, please check at http://www.coralbits.com, as a commercial license is also available.
+
+## Contact
+
+Feel free to contact us at info@coralbits.com, or use the Issue tracker at github.
