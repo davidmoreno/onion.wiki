@@ -4,9 +4,15 @@ Normally a new handler is created that can serve the data, reading it from a fil
 
 The name **onion** comes from that idea that the path transversal is done using many layers: on one layer you set the auth control, on another you check the server hostname (so you can have virtual hosts) on another a regular expression sends you to one or another path... Check on [[examples]] for how to do it.
 
+## Documentation
+
+Full API is described at http://coralbits.com/staticc/libonion/html/index.html . On this wiki there are some recipes on how to use different parts of the API. 
+
+If you plan to learn on how to use libonion, check first here the wiki, not centering on teh details, but the general ideas, then check the examples and when information on specific functions/structures is needed check the API documentation.
+
 ## Features
 
-* Lightweight **C library** to add a webserver to an existing program
+* Lightweight **C library** to add a webserver to an existing program, thought to be [[ABI compatible]].
 * Provides everything necessary to add [[full webserver functionality]].
 * [[ARM]] support
 * [[SSL]] support via gnutls ([[http://www.gnu.org/software/gnutls/]]).
