@@ -8,7 +8,13 @@ For many projects it might not be interesting or useful, but for some others its
 
 It is similar to Django automatic autoreload on source modification, and on some Java frameworks. 
 
+## How it works
+
+crl first lists the source file parts of an executable, using readelf. Next step is compiling the program. Then sets an inotify for all them and executes the program. When inotify realizes there has been a change, it kills the program (first with a gentle SIGTERM, after some seconds with SIGKILL), and start the compile-run loop again.
+
+Compilation is performed executing `make` at current directory.
+
 ## Usage
 
-You can use directly the shell script at `tools/clr/compilerunloop.sh` or when onion is installed its installed as `clr`. It just needs the executable name, and its arguments. For example `clr examples/hello/hello` will work, as will `clr ./hello` at the right directory.
+You can use directly the shell script at `tools/clr/compilerunloop.sh` or when onion is installed its installed as `crl`. It just needs the executable name, and its arguments. For example `crl examples/hello/hello` will work, as will `crl ./hello` at the right directory.
 
