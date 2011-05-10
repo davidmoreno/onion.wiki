@@ -1,6 +1,6 @@
 The **url handler** is the only included handler in the core of libonion. It is nontheless the most useful and complete.
 
-It helps to map regular expressions to handlers, in a fashion similar to [[django urls]](https://docs.djangoproject.com/en/dev/topics/http/urls/). It also has some extra helpers to help user to avoid direct contact with the handler API. This simplifies most web application developments.
+It helps to map regular expressions to handlers, in a fashion similar to [django urls](https://docs.djangoproject.com/en/dev/topics/http/urls/). It also has some extra helpers to help user to avoid direct contact with the handler API. This simplifies most web application developments.
 
 ## URL handlers API
 
