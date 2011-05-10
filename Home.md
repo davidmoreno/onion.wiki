@@ -20,6 +20,7 @@ If you plan to learn on how to use libonion, check first here the wiki, not cent
 * [[Pthread]] support
 * [[PAM]] support
 * [[Templating]] system based on Django's
+* Keep-Alive via Content-Length and Chunk encoding.
 * Of course normal [[HTTP methods]]: GET, POST, file upload support
 * Console, syslog or custom [[logging]].
 * [[Compile Run Loop|crl]] Development helper: acts like instantaneus apply of source code modification to your web server.
