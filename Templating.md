@@ -73,3 +73,6 @@ Compile
 otemplate template.html template_html.c
 ```
 
+## See also
+
+Check https://github.com/davidmoreno/onion/tree/master/examples/fileserver_otemplate for a full working example.
