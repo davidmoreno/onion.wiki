@@ -18,7 +18,7 @@ Missing features:
 
 * **Screen resizing** Help wanted here as I could not manage to make it work, and believe me I tried.
 * **Some escape codes** There are still some escape codes that are not implemented.
-* On reconnect, there is buffer of current state of the terminal, so a terminal redraw has to be requested. Normally that's just a Control-L.
+* On reconnect, there is no buffer of current state of the terminal, so a terminal redraw has to be requested. Normally that's just a Control-L.
 
 ## Downloads
 
