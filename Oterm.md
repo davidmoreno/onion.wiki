@@ -21,8 +21,8 @@ Missing features:
 
 ## Downloads
 
-* [Onion i386](http://www.coralbits.com/onion/onion-i386/)
-* [Onion AMD64](http://www.coralbits.com/onion/onion-amd64/)
-* [Onion ARM](http://www.coralbits.com/onion/onion-arm/)
+* [Onion i386](http://www.coralbits.com/oterm/oterm-i386/)
+* [Onion AMD64](http://www.coralbits.com/oterm/oterm-amd64/)
+* [Onion ARM](http://www.coralbits.com/oterm/oterm-arm/)
 
 
