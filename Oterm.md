@@ -19,6 +19,7 @@ Missing features:
 * **Some escape codes** There are still some escape codes that are not implemented.
 * Better line handling. Currently there is no automatic new line when line overflow, which results on something weird.
 * On reconnect, there is no buffer of current state of the terminal, so a terminal redraw has to be requested. Normally that's just a Control-L.
+* some more session management: close terminals, some signal when terminal process finishes.
 
 ## Downloads
 
