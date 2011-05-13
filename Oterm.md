@@ -16,8 +16,8 @@ As its over HTTP, there is no connection session, so user can disconnect and com
 
 Missing features:
 
-* **Screen resizing** Help wanted here as I could not manage to make it work, and believe me I tried.
 * **Some escape codes** There are still some escape codes that are not implemented.
+* Better line handling. Currently there is no automatic new line when line overflow, which results on something weird.
 * On reconnect, there is no buffer of current state of the terminal, so a terminal redraw has to be requested. Normally that's just a Control-L.
 
 ## Downloads
