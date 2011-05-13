@@ -21,6 +21,8 @@ Missing features:
 
 ## Downloads
 
+Its recommended that you download libonion and compile oterm yourself, anyway here are statically linked binaries that should work on a proper Linux environment. They are compiled with Ubuntu 11.04, but should work on any other environment.
+
 * [Onion i386](http://www.coralbits.com/oterm/oterm-i386/)
 * [Onion AMD64](http://www.coralbits.com/oterm/oterm-amd64/)
 * [Onion ARM](http://www.coralbits.com/oterm/oterm-arm/)
