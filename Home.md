@@ -33,7 +33,7 @@ libonion is in active use on ARM projects and comes with several quite usefull e
 
 ## License
 
-libonion is licensed under AGPLv3. This allows to use it on any AGPL project. If you need libonion for a project that does not fit this license, please check at http://www.coralbits.com, as a commercial license is also available.
+libonion is licensed under [[AGPLv3|AGPL license]]. This allows to use it on any AGPL project. If you need libonion for a project that does not fit this license, please check at http://www.coralbits.com, as a commercial license is also available.
 
 ## Contact
 
