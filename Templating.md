@@ -30,6 +30,7 @@ Template tags are code instructions for the template. They may be a conditional 
 * `if .. else .. endif` The first gets an expression (simple ones by the moment), and if true goes on with the first part, if not with the second. This second part is optional.
 * `for .. endfor` Loops over the values of a given dictionary. If its not a dictionary its does nothing. This is different from pythons, but by the moment onion dictionaries only can have or strings or dictionaries. Access to values instead of key is preffered as normally the value is more valuable. This may change in the short future.
 * `load` Loads an external plugin to add more template tags
+* `extends`, `block` and `endblock`. With these you can create a template for a site, and set some block that will be changed later. Check https://github.com/davidmoreno/onion/tree/master/tests/07-otemplate for an exmaple (extended.html and base.html).
 
 Included is the `i18n` template tag library, that adds the `trans` template tag: prints the quoted text using gettext, so its easily translatable.
 
