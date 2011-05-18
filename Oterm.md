@@ -2,6 +2,10 @@
 
 oterm is a web browser unix terminal. It serves a console so you can access your server from anywhere in the world where you have an Internet connection. It effectively is an xterm in a browser.
 
+[[oterm-thumbnail.png]]
+
+[See Oterm screenshot full size](oterm.png)
+
 Main features:
 
 * **Standalone** Just the executable contains everything you need to serve the terminal.
