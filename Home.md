@@ -16,6 +16,7 @@ If you plan to learn on how to use libonion, check first here the wiki, not cent
 * Provides everything necessary to add [[full webserver functionality]].
 * [[ARM]] support
 * [[SSL]] support via gnutls ([[http://www.gnu.org/software/gnutls/]]).
+* [[I18N]] support
 * [[Session]] support
 * [[Pthread]] support
 * [[PAM]] support
