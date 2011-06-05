@@ -1,14 +1,14 @@
-libonion is a lightweight library to help you to create webservers in C programming language. These webservers may be a web application, expanding you own application to have some web functionality, or a fully featured webserver if you want.
+libonion is a lightweight library to help you create webservers in C programming language. These webservers may be a web application, a means of expanding your own application to give it web functionality or even a fully featured webserver.
 
-Normally a new handler is created that can serve the data, reading it from a file, processing some data... but there are many default handlers included with the most standard needs. 
+The user can create new handlers that serve reading data from a file or creating them. However, there are many default handlers included to address the most frequently required needs. 
 
-The name **onion** comes from that idea that the path transversal is done using many [[layers]] of [[handlers]]: on one layer you set the auth control, on another you check the server hostname (so you can have virtual hosts) on another a regular expression sends you to one or another path... Check on [[examples]] for how to do it.
+The name **libonion** comes from the idea that the path transversal is being done using many [[layers]] of [[handlers]]: on one layer you set the auth control, on another you check the server hostname (so that you could have virtual hosts) and on yet another a regular expression sends you across to one or another path... Check on [[examples]] for how to do it.
 
 ## Documentation
 
 Full API is described at http://coralbits.com/staticc/libonion/html/index.html . On this wiki there are some recipes on how to use different parts of the API. 
 
-If you plan to learn on how to use libonion, check first here the wiki, not centering on teh details, but the general ideas, then check the examples and when information on specific functions/structures is needed check the API documentation.
+If you plan to learn on how to use libonion, first scan through this wiki not centering on the details but on general ideas, then go through the examples and when information on specific functions/structures is needed go to the API documentation.
 
 ## Features
 
@@ -22,7 +22,7 @@ If you plan to learn on how to use libonion, check first here the wiki, not cent
 * [[PAM]] support
 * [[Templating]] system based on Django's
 * Keep-Alive via Content-Length and Chunk encoding.
-* Of course normal [[HTTP methods]]: GET, POST, file upload support
+* [[HTTP methods]]: GET, POST, file upload support
 * Console, syslog or custom [[logging]].
 * IPv4 and IPv6 support.
 * [[Compile Run Loop|crl]] Development helper: acts like instantaneus apply of source code modification to your web server.
@@ -32,7 +32,7 @@ If you plan to learn on how to use libonion, check first here the wiki, not cent
 
 ## Current usage
 
-libonion is in active use on ARM projects and comes with several quite usefull example programs.
+libonion is currently being used on ARM projects and comes with several quite usefull example programs.
 
 ## License
 
