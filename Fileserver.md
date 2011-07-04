@@ -1,6 +1,6 @@
-# libonion fileserver
+# onion fileserver
 
-There are several versions of fileservers located at libonion examples. *basic* is the simplest of them and with just 15 lines of code it sports SSL, PAM authentication and directory export. Then there is *fileserver*, which uses the internal file browser with custom headers and footer, and also allows to upload files. Finally, there is *fileserver_otemplate*, which uses a custom fileserver and which has otemplate templating, allowing the user to personalize it.
+There are several versions of fileservers located at onion examples. *basic* is the simplest of them and with just 15 lines of code it sports SSL, PAM authentication and directory export. Then there is *fileserver*, which uses the internal file browser with custom headers and footer, and also allows to upload files. Finally, there is *fileserver_otemplate*, which uses a custom fileserver and which has otemplate templating, allowing the user to personalize it.
 
 All [these examples](https://github.com/davidmoreno/onion/tree/master/examples) are located at the examples subdirectory on the source distribution.
 
