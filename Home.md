@@ -1,14 +1,14 @@
-libonion is a lightweight library to help you create webservers in C programming language. These webservers may be a web application, a means of expanding your own application to give it web functionality or even a fully featured webserver.
+onion is a lightweight library to help you create webservers in C programming language. These webservers may be a web application, a means of expanding your own application to give it web functionality or even a fully featured webserver.
 
 The user can create new handlers that serve reading data from a file or creating them. However, there are many default handlers included to address the most frequently required needs. 
 
-The name **libonion** comes from the idea that the path transversal is being done using many [[layers]] of [[handlers]]: on one layer you set the auth control, on another you check the server hostname (so that you could have virtual hosts) and on yet another a regular expression sends you across to one or another path... Check on [[examples]] for how to do it.
+The name **onion** comes from the idea that the path transversal is being done using many [[layers]] of [[handlers]]: on one layer you set the auth control, on another you check the server hostname (so that you could have virtual hosts) and on yet another a regular expression sends you across to one or another path... Check on [[examples]] for how to do it.
 
 ## Documentation
 
 Full API is described at http://coralbits.com/staticc/libonion/html/index.html . On this wiki there are some recipes on how to use different parts of the API. 
 
-If you plan to learn on how to use libonion, first scan through this wiki not centering on the details but on general ideas, then go through the examples and when information on specific functions/structures is needed go to the API documentation.
+If you plan to learn on how to use onion, first scan through this wiki not centering on the details but on general ideas, then go through the examples and when information on specific functions/structures is needed go to the API documentation.
 
 ## Features
 
@@ -32,12 +32,14 @@ If you plan to learn on how to use libonion, first scan through this wiki not ce
 
 ## Current usage
 
-libonion is currently being used on ARM projects and comes with several quite usefull example programs.
+onion is currently being used on ARM projects and comes with several quite usefull example programs.
 
 ## License
 
-libonion is licensed under [[AGPLv3|AGPL license]]. This allows to use it on any AGPL project. If you need libonion for a project that does not fit this license, please check at http://www.coralbits.com, as a commercial license is also available.
+onion is licensed under [[LGPLv3]] and [[AGPLv3|AGPL]] licenses. This allows to use it on any project. If you need consultant help for any project, please check at http://www.coralbits.com, as a commercial support is available.
 
 ## Contact
 
-Feel free to contact us at info@coralbits.com, or use the Issue tracker at github.
+There is a mailing list at https://groups.google.com/a/coralbits.com/group/onion-dev/topics.
+
+Also feel free to contact us at info@coralbits.com, or use the Issue tracker at github.
