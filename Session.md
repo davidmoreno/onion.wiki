@@ -1,4 +1,4 @@
-libonion has session support.
+onion has session support.
 
 On this stage of development it is just on memory sessions, so when the process finishes, all sessions are lost.
 
