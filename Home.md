@@ -20,7 +20,7 @@ If you plan to learn on how to use onion, first scan through this wiki not cente
 * [[Session]] support
 * [[Pthread]] support
 * [[PAM]] support
-* [[Templating]] system based on Django's
+* [[Templating]] system based on Django's, including [[otemplate debugging]].
 * Keep-Alive via Content-Length and Chunk encoding.
 * [[HTTP methods]]: GET, POST, file upload support
 * Console, syslog or custom [[logging]].
