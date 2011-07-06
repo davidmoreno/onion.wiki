@@ -35,11 +35,11 @@ List the source:
     35      {% endfor %}
     36      </tbody>
 
-Run and it will stop at breakpoint:
+Run and it will stop at breakpoint. As normal it stops on next eligible line:
 
     (gdb) r
-    Breakpoint 1, fileserver_html (context=0xb7401048, res=0xb74009b8) at [...]'/onion/examples/fileserver_otemplate/fileserver.html:30
-    30       <tr>
+    Breakpoint 1, fileserver_html (context=0xb7401048, res=0xb74009b8) at [...]'/onion/examples/fileserver_otemplate/fileserver.html:31
+31        <td><a href="{{file.name}}{% if file.type == "dir" %}/{% endif %}">{{file.name}}</a></td>
 
 And show some variable status. This needs some knowledge of the library:
 
@@ -52,8 +52,22 @@ And show some variable status. This needs some knowledge of the library:
     (gdb) print onion_dict_rget(context, "files", ".", "size", 0)
     $4 = 0xb740a680 "4096"
     (gdb) print onion_block_data(onion_dict_to_json(onion_dict_get_dict(context, "files")))
-    $44 = 0xb7402468 "{\".\":{\"name\":\".\", \"owner\":\"500\", \"size\":\"4096\", \"type\":\"dir\"}, 
+    $5 = 0xb7402468 "{\".\":{\"name\":\".\", \"owner\":\"500\", \"size\":\"4096\", \"type\":\"dir\"}, 
                     \"..\":{\"name\":\"..\", \"owner\":\"500\", \"size\":\"4096\", \"type\":\"dir\"}, 
-                    \"CMakeFiles\":{\"name\":\"CMakeFiles\", \"owner\":\"500\", \"size\":\"4096\", \"type\":\""...
+                    \"CMakeFiles\":{\"name\":\"CMakeFiles\", \"owner\":\"500\", \"size\":\"4096\", 
+                                    \"type\":\""...
+
+As we are in a loop, we also have the "file" variable:
+
+    (gdb) print onion_dict_rget(context, "file", "name", 0)
+    $6 = 0xb7402c18 "."
+    (gdb) p onion_dict_rget(context, "file", "size", 0)
+    $7 = 0xb7402c98 "4096"
+    (gdb) c
+    [...]
+    (gdb) print onion_dict_rget(context, "file", "name", 0)
+    $15 = 0xb7402df0 "fileserver_otemplate"
+    (gdb) p onion_dict_rget(context, "file", "size", 0)
+    $16 = 0xb7402f60 "22973"
 
 Just now its not very intuitive, but we hope to make it better in the future.
