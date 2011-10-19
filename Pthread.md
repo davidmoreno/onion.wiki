@@ -1,6 +1,8 @@
 libonion has full support for pthreading. 
 
-Sadly this support is on on fork model: for each request a new thread is created. This is not as efficient as possible and in the future it may be tweaked. 
+This support has two versions, basic fork model, where each new thread is made per each new connection (so efficient throught keep-alive, but no more), and a pool mode.
+
+The mode can be selected passing the proper flag to the onion object creation, **O_THREADED** or **O_POOL**. Actually O_POOL is implemented using epoll, with each thread waiting a thread to be ready, so it is the bit OR mask of O_POLL|O_THREADED.
 
 Internally all data is decoupled on the request object and there is no global state, so its inherently thread safe. There anyway one point where libonion can not ensure this thread safety and thats in user code.
 
