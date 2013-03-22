@@ -6,7 +6,7 @@ The name **onion** comes from the idea that the path transversal is being done u
 
 ## Documentation
 
-Full API is described at http://coralbits.com/staticc/libonion/html/index.html . On this wiki there are some recipes on how to use different parts of the API. 
+Full API is described at http://coralbits.com/static/onion/ . On this wiki there are some recipes on how to use different parts of the API. 
 
 If you plan to learn on how to use onion, first scan through this wiki not centering on the details but on general ideas, then go through the examples and when information on specific functions/structures is needed go to the API documentation.
 
