@@ -10,6 +10,12 @@ Full API is described at http://coralbits.com/static/onion/ . On this wiki there
 
 If you plan to learn on how to use onion, first scan through this wiki not centering on the details but on general ideas, then go through the examples and when information on specific functions/structures is needed go to the API documentation.
 
+## In depth articles
+
+* [[Path dispatching URLs|URLs]]
+* [[Session]]
+* [[Templating]]
+
 ## Features
 
 * Lightweight **C library** to add a webserver to an existing program, thought to be [[ABI compatible]].
@@ -26,9 +32,7 @@ If you plan to learn on how to use onion, first scan through this wiki not cente
 * Console, syslog or custom [[logging]].
 * IPv4 and IPv6 support.
 * [[Compile Run Loop|crl]] Development helper: acts like instantaneus apply of source code modification to your web server.
-
-
-
+* [[C++]] and [[Python]] bindings.
 
 ## Current usage
 
@@ -36,7 +40,9 @@ onion is currently being used on ARM projects and comes with several quite usefu
 
 ## License
 
-onion is licensed under [[LGPLv3]] and [[AGPLv3|AGPL]] licenses. This allows to use it on any project. If you need consultant help for any project, please check at http://www.coralbits.com, as a commercial support is available.
+onion is licensed under [[GPLv2]] and [[Apache2]] licenses. This allows to use it on any project. If you need consultant help for any project, please check at http://www.coralbits.com, as a commercial support is available.
+
+Examples are under AGPL license.
 
 ## Contact
 
