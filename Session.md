@@ -30,15 +30,24 @@ This handler stores in the session data the `?data=` query value, and returns it
 
 ## sqlite3 based sessions
 
-To enable sqlite based sessions it must be set as the session backend at the onion object:
+To enable sqlite based sessions, you must be set the session backend of the onion object:
 
 ```
-onion o=onion_new(0);
-onion_set_sessions_backend(o,  onion_sessions_sqlite3_new( my_sqlite3_database_filename ) );
+onion* o=onion_new(0);
+onion_set_session_backend(o,  onion_sessions_sqlite3_new( my_sqlite3_database_filename ) );
 ```
 
 ## Memory based sessions
-Session dictionary is uses as a normal dictionary, but as it has the session data many threads may want to access the same data at the same time. Because of that programmer must take care of using `onion_lock_read`, `onion_lock_write` and `onion_unlock` where appropriate.
+Memory backed sessions use a normal dictionary object as the backend, but in a multithreaded server, the dictionary can be accessed by multiple threads simultaneously. In this case, you must use `onion_lock_read`, `onion_lock_write`, and `onion_unlock` where appropriate.
+
+## Redis based sessions
+
+To enabled Redis backed sessions, you must set the session backend of the onion object:
+
+```
+onion* o = onion_new(0);
+onion_set_session_backend(o, onion_sessions_redis_new(my_server_ip, my_server_port));
+```
 
 ## Cookies
 
