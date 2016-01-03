@@ -1,6 +1,6 @@
 onion has session support.
 
-There is support for both memory based sessions and sqlite3. Sqlite3 are not specially optimized, but should work for basic servers. Now there is also a framework so developers can create their own backends.
+There is support for memory based sessions, sqlite3 sessions, and Redis sessions. Sqlite3 sessions are not specially optimized, but should work for basic servers. Now there is also a framework so developers can create their own backends.
 
 ## Use of the sessions
 
